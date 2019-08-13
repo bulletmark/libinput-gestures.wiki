@@ -1,4 +1,4 @@
-I used config from [McNielCho](https://github.com/bulletmark/libinput-gestures/wiki/User-Custom-Configuration:--McNielCho) and I faced issue with xdotool reported [link](https://github.com/bulletmark/libinput-gestures/issues/151) and [here](https://github.com/jordansissel/xdotool/issues/10). xdotool freezes system on any action when I have different then English keyboard layout. So, I decided to use different tool to simulate keyboard actions. I found xte util. I created config based on McNielCho's. It works perfectly on my Ubuntu 18.04 LTS without any freezes.
+I used config from [McNielCho](https://github.com/bulletmark/libinput-gestures/wiki/User-Custom-Configuration:--McNielCho) and I faced issue with xdotool reported [here](https://github.com/bulletmark/libinput-gestures/issues/151) and [here](https://github.com/jordansissel/xdotool/issues/10). xdotool freezes system on any action when I have different then English keyboard layout. So, I decided to use different tool to simulate keyboard actions. I found xte util. I created config based on McNielCho's. It works perfectly on my Ubuntu 18.04 LTS without any freezes.
 
 xte is available in Ubuntu repos:
 ```
